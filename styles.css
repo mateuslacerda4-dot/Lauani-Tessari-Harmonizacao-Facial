@@ -398,7 +398,7 @@ section { padding: 5.5rem 0; }
 /* ===== WhatsApp Float ===== */
 .whatsapp-float {
   position: fixed;
-  bottom: 28px;
+  bottom: 172px;
   right: 28px;
   width: 58px;
   height: 58px;
@@ -436,6 +436,28 @@ section { padding: 5.5rem 0; }
   transform: scale(1.08);
   box-shadow: 0 8px 28px rgba(188, 24, 136, 0.5);
 }
+
+.maps-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 58px;
+  height: 58px;
+  background: #EA4335;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(234, 67, 53, 0.4);
+  z-index: 99;
+  transition: var(--transition);
+}
+
+.maps-float:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 28px rgba(234, 67, 53, 0.5);
+}
+
 
 /* ===== Responsive ===== */
 @media (max-width: 900px) {
