@@ -416,6 +416,27 @@ section { padding: 5.5rem 0; }
   box-shadow: 0 8px 28px rgba(37, 211, 102, 0.5);
 }
 
+/* ===== Instagram Float (acima do WhatsApp) ===== */
+.instagram-float {
+  position: fixed;
+  bottom: 100px;
+  right: 28px;
+  width: 58px;
+  height: 58px;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(188, 24, 136, 0.4);
+  z-index: 99;
+  transition: var(--transition);
+}
+.instagram-float:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 28px rgba(188, 24, 136, 0.5);
+}
+
 /* ===== Responsive ===== */
 @media (max-width: 900px) {
   .sobre-grid { grid-template-columns: 1fr; gap: 2.5rem; }
