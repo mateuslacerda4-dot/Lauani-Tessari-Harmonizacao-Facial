@@ -10,7 +10,7 @@ Este repositório contém o site institucional com informações sobre os proced
 - **Local:** São Paulo/SP  
 - **WhatsApp:** +55 17 99705-6483  
 - **E-mail:** tessarilauani@gmail.com  
-- **Instagram:** [@dra_lauani tessari](https://instagram.com/dra_lauani tessari)
+- **Instagram:** [@dra_lauanitessari](https://www.instagram.com/dra_lauanitessari?lqvp=bzYwNGJ0cGwwcWoz)
 
 ## Como visualizar
 
